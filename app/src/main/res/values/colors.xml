@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- 60-30-10 Fresh & Energetic Color Palette -->
+    <color name="primary_light">#F5F5F5</color> <!-- 60% - Light Gray for backgrounds -->
+    <color name="primary_green">#27AE60</color> <!-- 30% - Green for health, energy, growth -->
+    <color name="accent_orange">#F39C12</color> <!-- 10% - Orange for highlights and buttons -->
+    
+    <color name="secondary_light">#FAFAFA</color>
+    <color name="secondary_green">#2ECC71</color>
+    <color name="secondary_orange">#FFA726</color>
+</resources>

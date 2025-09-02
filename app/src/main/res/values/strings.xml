@@ -1,0 +1,159 @@
+<resources>
+    <!-- App name -->
+    <string name="app_name">FitNest</string>
+    <string name="app_tagline">Your Fitness Journey Starts Here</string>
+    <string name="app_logo">App Logo</string>
+
+    <!-- Login and Register Strings -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Sign in to continue your fitness journey</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login">Login</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="register">Register</string>
+    <string name="create_account">Create Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="login_here">Login Here</string>
+
+    <!-- Profile Setup Strings -->
+    <string name="setup_profile">Complete Your Profile</string>
+    <string name="profile_subtitle">We need some information to personalize your fitness experience</string>
+    <string name="gender">Gender</string>
+    <string name="age">Age</string>
+    <string name="years">Years</string>
+    <string name="height_cm">Height (cm)</string>
+    <string name="weight_kg">Weight (kg)</string>
+    <string name="height">Height</string>
+    <string name="weight">Weight</string>
+    <string name="fitness_goal">Fitness Goal</string>
+    <string name="activity_level">Activity Level</string>
+    <string name="save_and_continue">Save &amp; Continue</string>
+
+    <!-- Home/Dashboard Strings -->
+    <string name="dashboard">Dashboard</string>
+    <string name="greeting">Hi, Alex!</string>
+    <string name="motivation_text">Keep pushing your limits today!</string>
+    <string name="today_overview">Today\'s Overview</string>
+    <string name="steps">Steps</string>
+    <string name="steps_taken">Steps Taken</string>
+    <string name="steps_goal">84% of daily goal</string>
+    <string name="calories">Calories</string>
+    <string name="calories_burned">Calories Burned</string>
+    <string name="calories_goal">68% of daily goal</string>
+    <string name="weekly_progress">Weekly Progress</string>
+    <string name="progress_summary">Progress Summary</string>
+    <string name="weekly_goal">Weekly Workout Goal</string>
+    <string name="monthly_goal">Monthly Workout Goal</string>
+    <string name="weekly_chart">Weekly activity chart</string>
+    <string name="weekly_summary">You\'re 23% more active than last week!</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="start_workout">Start Workout</string>
+    <string name="track_workout">Track Workout</string>
+    <string name="track_diet">Track Diet</string>
+    <string name="steps_icon">Steps icon</string>
+    <string name="calories_icon">Calories icon</string>
+    <string name="profile_image">Profile image</string>
+
+    <!-- Bottom Navigation -->
+    <string name="home">Home</string>
+    <string name="workouts">Workouts</string>
+    <string name="diet">Diet</string>
+    <string name="profile">Profile</string>
+
+    <!-- Workout Screen -->
+    <string name="workout_details">Workout Details</string>
+    <string name="exercise_type">Exercise Type:</string>
+    <string name="duration">Duration (minutes):</string>
+    <string name="hours">Hours</string>
+    <string name="minutes">Minutes</string>
+    <string name="sets_and_reps">Sets and Reps:</string>
+    <string name="sets">Sets:</string>
+    <string name="reps">Reps:</string>
+    <string name="notes">Notes:</string>
+    <string name="notes_hint">How was your workout?</string>
+    <string name="enter_duration">Enter duration</string>
+    <string name="enter_sets">Enter number of sets</string>
+    <string name="enter_reps">Enter number of reps</string>
+    <string name="save_workout">Save Workout</string>
+    <string name="save">Save</string>
+    <string name="back">Back</string>
+    <string name="back_to_home">Back to Home</string>
+    
+    <!-- Workout Types -->
+    <string name="select_exercise">Select exercise type</string>
+    <string name="running">Running</string>
+    <string name="walking">Walking</string>
+    <string name="cycling">Cycling</string>
+    <string name="swimming">Swimming</string>
+    <string name="weight_training">Weight Training</string>
+    <string name="yoga">Yoga</string>
+    <string name="other">Other</string>
+    
+    <!-- Diet Tracker Screen -->
+    <string name="meal_details">Meal Details</string>
+    <string name="meal_type">Meal Type:</string>
+    <string name="meal_description">Meal Description:</string>
+    <string name="enter_meal_description">Describe what you ate</string>
+    <string name="enter_calories">Enter calories</string>
+    <string name="notes_hint_diet">Any notes about this meal?</string>
+    <string name="select_meal_type">Select meal type</string>
+    <string name="breakfast">Breakfast</string>
+    <string name="lunch">Lunch</string>
+    <string name="dinner">Dinner</string>
+    <string name="snack">Snack</string>
+    
+    <!-- Profile Screen -->
+    <string name="personal_info">Personal Information</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="logout">Logout</string>
+    <string name="exit_app">Exit App</string>
+    <string name="logout_confirmation_title">Logout</string>
+    <string name="logout_confirmation_message">Are you sure you want to logout?</string>
+    <string name="exit_confirmation_title">Exit App</string>
+    <string name="exit_confirmation_message">Are you sure you want to exit the app?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="logout_success">Logged out successfully</string>
+    <string name="edit_profile_coming_soon">Edit profile feature coming soon!</string>
+    
+    <!-- Values for fitness goals and activity levels referenced by index -->
+    <string name="fitness_goals_array_item_1">Lose Weight</string>
+    <string name="activity_levels_array_item_3">Moderate (exercise 3-5 times/week)</string>
+    
+    <!-- Toast Messages -->
+    <string name="please_select_exercise">Please select an exercise type</string>
+    <string name="please_enter_duration">Please enter duration</string>
+    <string name="workout_saved">Workout saved successfully!</string>
+    <string name="please_select_meal_type">Please select a meal type</string>
+    <string name="please_enter_meal_description">Please enter a meal description</string>
+    <string name="please_enter_calories">Please enter calories</string>
+    <string name="meal_saved">Meal saved successfully!</string>
+
+    <!-- Array values for spinners -->
+    <string-array name="gender_options">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+        <item>Prefer not to say</item>
+    </string-array>
+
+    <string-array name="fitness_goals">
+        <item>Lose Weight</item>
+        <item>Build Muscle</item>
+        <item>Improve Endurance</item>
+        <item>Maintain Health</item>
+        <item>Increase Flexibility</item>
+    </string-array>
+
+    <string-array name="activity_levels">
+        <item>Sedentary (little or no exercise)</item>
+        <item>Light (exercise 1-3 times/week)</item>
+        <item>Moderate (exercise 3-5 times/week)</item>
+        <item>Active (daily exercise or intense exercise 3-4 times/week)</item>
+        <item>Very Active (intense exercise 6-7 times/week)</item>
+    </string-array>
+</resources>

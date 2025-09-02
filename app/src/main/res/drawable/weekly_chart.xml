@@ -1,0 +1,6 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/secondary_light" />
+    
+    <!-- This is just a placeholder. In a real app, you would use a charting library -->
+</shape>
